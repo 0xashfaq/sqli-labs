@@ -1,5 +1,27 @@
 README
 ================
+
+> **Credit:** SQLI-LABS was created by **Audi-1 (Dhakkan)** — original project:
+> https://github.com/Audi-1/sqli-labs. All lessons, the database and the
+> learning material are their work. This fork only ports the labs to PHP 8,
+> adds a Docker image and gives the pages a new UI; the lessons and their
+> vulnerabilities are unchanged.
+
+**Warning:** this application is intentionally vulnerable. Run it only on your
+own machine (the commands below bind it to 127.0.0.1) and never on a public server.
+
+Quick start with Docker:
+
+    git clone -b php8-docker <this-repo-url> sqli-labs
+    cd sqli-labs
+    docker compose up -d
+    # open http://localhost:8080/
+
+| Home page | Lesson 1 — UNION injection | Lesson 5 — error-based injection |
+|---|---|---|
+| ![Home page](docs/screenshots/home.png) | ![Lesson 1](docs/screenshots/less-1-union.png) | ![Lesson 5](docs/screenshots/less-5-error.png) |
+
+================
 SQLI-LABS is a platform to learn SQLI 
 Following labs are covered for GET and POST scenarios:
 
