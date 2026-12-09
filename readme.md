@@ -12,7 +12,7 @@ own machine (the commands below bind it to 127.0.0.1) and never on a public serv
 
 Quick start with Docker:
 
-    git clone -b php8-docker <this-repo-url> sqli-labs
+    git clone -b php8-docker https://github.com/0xashfaq/sqli-labs.git
     cd sqli-labs
     docker compose up -d
     # open http://localhost:8080/
