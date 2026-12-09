@@ -4,6 +4,7 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <title>Less-3 Error Based- String (with Twist) </title>
 
+<link rel="icon" href="../favicon.ico" sizes="any" /><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" /><link rel="stylesheet" href="../assets/labs.css" /><script src="../assets/labs.js" defer></script>
 </head>
 
 <body bgcolor="#000000">

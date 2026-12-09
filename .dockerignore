@@ -1,0 +1,6 @@
+.git
+*~
+*.mm
+SQL Injections.png
+tomcat-files.zip
+docker-compose.yml

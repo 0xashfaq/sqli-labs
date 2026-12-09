@@ -31,6 +31,25 @@ Following labs are covered for GET and POST scenarios:
 12. Secondary channel extraction
 
 ========================================================================================
+Running on modern PHP (PHP 7.x / 8.x) and Docker:
+
+The labs were written for the old mysql_* API, which PHP 7 removed. The file
+sql-connections/mysql-compat.php re-implements mysql_*, mysql_escape_string()
+and get_magic_quotes_gpc() on top of mysqli, and turns off PHP 8.1's mysqli
+exceptions. Every lesson still shows SQL errors, so all the injection
+techniques keep working. db-creds.inc loads this file automatically. You need
+the PHP mysqli extension (php-mysql package).
+
+Docker (Apache + PHP 8.4 + MariaDB in one container, database is set up automatically):
+
+    docker build -t sqli-labs:php8 .
+    docker run -d --name sqli-labs -p 127.0.0.1:8080:80 -v sqli-labs-db:/var/lib/mysql sqli-labs:php8
+    # or: docker compose up -d
+
+Then browse to http://localhost:8080/ . The database credentials inside the
+container are root/toor (set with the DB_USER / DB_PASS environment variables).
+
+========================================================================================
 Install Instructions:
 
 1. Unzip the contents inside the apache folder, for example under /var/www

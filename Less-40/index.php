@@ -7,6 +7,7 @@ include("../sql-connections/db-creds.inc");
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <title>Less-40 **stacked Query String type Blind**</title>
+<link rel="icon" href="../favicon.ico" sizes="any" /><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" /><link rel="stylesheet" href="../assets/labs.css" /><script src="../assets/labs.js" defer></script>
 </head>
 
 <body bgcolor="#000000">
@@ -32,7 +33,7 @@ fclose($fp);
 //mysql connections for stacked query examples.
 $con1 = mysqli_connect($host,$dbuser,$dbpass,$dbname);
 // Check connection
-if (mysqli_connect_errno($con1))
+if (mysqli_connect_errno())
 {
     echo "Failed to connect to MySQL: " . mysqli_connect_error();
 }

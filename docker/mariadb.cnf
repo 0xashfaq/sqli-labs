@@ -1,0 +1,4 @@
+[mysqld]
+bind-address = 127.0.0.1
+# Behave like the old MySQL 5.x the labs were written for (no strict mode, no ONLY_FULL_GROUP_BY).
+sql_mode = ""

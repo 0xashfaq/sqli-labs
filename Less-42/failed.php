@@ -11,6 +11,7 @@ if (!isset($_COOKIE["Auth"]))
 ?>
 <html>
 <head>
+<link rel="icon" href="../favicon.ico" sizes="any" /><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" /><link rel="stylesheet" href="../assets/labs.css" /><script src="../assets/labs.js" defer></script>
 </head>
 <body bgcolor="#000000">
 <div align="right">

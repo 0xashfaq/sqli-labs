@@ -1,0 +1,11 @@
+services:
+  sqli-labs:
+    build: .
+    image: sqli-labs:php8
+    container_name: sqli-labs
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - sqli-labs-db:/var/lib/mysql
+volumes:
+  sqli-labs-db:

@@ -13,6 +13,7 @@ include("../sql-connections/sql-connect.php");
 <head>
 <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
 <title>Less-42 - Stacked Query </title>
+<link rel="icon" href="../favicon.ico" sizes="any" /><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" /><link rel="stylesheet" href="../assets/labs.css" /><script src="../assets/labs.js" defer></script>
 </head>
 <body bgcolor="#000000">
 

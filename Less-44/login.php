@@ -1,5 +1,6 @@
 <html>
 <head>
+<link rel="icon" href="../favicon.ico" sizes="any" /><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" /><link rel="stylesheet" href="../assets/labs.css" /><script src="../assets/labs.js" defer></script>
 </head>
 <body bgcolor="#000000">
 <font size="3" color="#FFFF00">
@@ -26,7 +27,7 @@ $con1 = mysqli_connect($host,$dbuser,$dbpass, $dbname);
    $password = $_POST["login_password"];
 
    // Check connection
-   if (mysqli_connect_errno($con1))
+   if (mysqli_connect_errno())
    {
        echo "Failed to connect to MySQL: " . mysqli_connect_error();
    }
